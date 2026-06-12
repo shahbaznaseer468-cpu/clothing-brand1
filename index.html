@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Threadline — Demo Clothing Store</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Thread<span>line</span></a>
+    <div class="search-wrap">
+      <input id="search-input" type="search" placeholder="Search products…" aria-label="Search products" />
+    </div>
+    <button id="cart-toggle" class="cart-btn" aria-label="Open cart">
+      🛒 <span id="cart-count" class="cart-count">0</span>
+    </button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>New Season. New Wardrobe.</h1>
+      <p>Explore our demo collection of tees, denim, jackets and more.</p>
+      <a href="#catalog" class="btn-primary">Shop now</a>
+    </div>
+  </section>
+
+  <main id="catalog" class="catalog">
+    <div class="catalog-header">
+      <h2>Shop the collection</h2>
+      <div id="category-filters" class="filters" role="group" aria-label="Filter by category"></div>
+    </div>
+    <div id="product-grid" class="product-grid"></div>
+    <p id="empty-state" class="empty-state" hidden>No products match your search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Threadline — a demo store with mock data. No real purchases here!</p>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div id="cart-overlay" class="cart-overlay" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping cart" hidden>
+    <div class="cart-header">
+      <h2>Your cart</h2>
+      <button id="cart-close" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">$0.00</strong>
+      </div>
+      <button id="checkout-btn" class="btn-primary full">Checkout (demo)</button>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
